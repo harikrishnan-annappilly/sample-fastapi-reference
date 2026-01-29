@@ -1,0 +1,6 @@
+fastapi[standard]           # Appliation
+sqlmodel                    # Database
+alembic                     # Database migration
+passlib[bcrypt]             # Hashing
+python-jose[cryptography]   # Security JWT
+pymysql                     # for my sql
