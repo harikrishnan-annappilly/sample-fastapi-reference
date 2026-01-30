@@ -5,6 +5,7 @@ from sqlalchemy import pool
 from sqlmodel import SQLModel
 from category.models import CategoryModel
 from product.models import ItemModel
+from user.model import UserModel
 from db import DATABASE_URL
 
 from alembic import context
